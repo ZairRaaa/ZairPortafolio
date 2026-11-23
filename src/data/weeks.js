@@ -2,6 +2,7 @@ const indexTopics = {
   9: 'Backend con PHP y JSP',
   10: 'Python y API de inventario',
   11: 'Django, plantillas y ORM',
+  12: 'Formularios, sesiones y permisos',
 };
 
 export const weeks = Array.from({ length: 15 }, (_, index) => {

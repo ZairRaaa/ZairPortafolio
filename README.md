@@ -72,7 +72,8 @@ Sistema de rastreo GPS de vehículos de residuos sólidos para la **Municipalida
 | [Semana 09](pages/cuaderno/semana-09/index.html) | Patio y Registro de contactos: PHP, JSP, sesiones, ciclo HTTP y despliegue local. Quince capturas ampliables. | ✅ Documentada |
 | [Semana 10](pages/cuaderno/semana-10/index.html) | Gestor de productos en Python y Almacén, una API REST con Express y MySQL. Doce capturas ampliables. | ✅ Documentada |
 | [Semana 11](pages/cuaderno/semana-11/index.html) | Punto & Papel y NEXO TECH: Django, arquitectura MTV, vistas, plantillas y ORM con SQLite. Doce capturas ampliables. | ✅ Documentada |
-| Semanas 12–15 | Páginas preparadas para documentar los siguientes aprendizajes. | 📝 Por desarrollar |
+| [Semana 12](pages/cuaderno/semana-12/index.html) | Fechas en JSP, Mesa de ayuda y tres casos grupales: préstamos, consultas médicas y asistencia y permisos. Diecinueve capturas ampliables. | ✅ Documentada |
+| Semanas 13–15 | Páginas preparadas para documentar los siguientes aprendizajes. | 📝 Por desarrollar |
 
 La primera semana incluye un recorrido interactivo de una petición web, una pregunta de repaso y fuentes de consulta.
 

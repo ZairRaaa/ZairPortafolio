@@ -15,6 +15,7 @@ import { WeekEight } from './src/pages/weeks/WeekEight.jsx';
 import { WeekNine } from './src/pages/weeks/WeekNine.jsx';
 import { WeekTen } from './src/pages/weeks/WeekTen.jsx';
 import { WeekEleven } from './src/pages/weeks/WeekEleven.jsx';
+import { WeekTwelve } from './src/pages/weeks/WeekTwelve.jsx';
 import { PendingWeek } from './src/pages/weeks/PendingWeek.jsx';
 import { weeks } from './src/data/weeks.js';
 import { readFileSync } from 'node:fs';
@@ -47,7 +48,8 @@ const reactPages = {
   'pages/cuaderno/semana-09/index.html': { rootId: 'week-root', Component: WeekNine },
   'pages/cuaderno/semana-10/index.html': { rootId: 'week-root', Component: WeekTen },
   'pages/cuaderno/semana-11/index.html': { rootId: 'week-root', Component: WeekEleven },
-  ...Object.fromEntries(weeks.slice(11).map(week => [
+  'pages/cuaderno/semana-12/index.html': { rootId: 'week-root', Component: WeekTwelve },
+  ...Object.fromEntries(weeks.slice(12).map(week => [
     'pages/cuaderno/' + week.path,
     { rootId: 'week-root', Component: PendingWeek, props: { week } },
   ])),

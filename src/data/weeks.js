@@ -3,6 +3,7 @@ const indexTopics = {
   10: 'Python y API de inventario',
   11: 'Django, plantillas y ORM',
   12: 'Formularios, sesiones y permisos',
+  13: 'APIs REST con Django REST Framework',
 };
 
 export const weeks = Array.from({ length: 15 }, (_, index) => {

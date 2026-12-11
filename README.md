@@ -23,7 +23,7 @@ Estudiante de **Ingeniería de Sistemas** en la **UNCP** · IX ciclo · Perú
 
 Soy **Zair Ken Rojas Cerron** y este es mi espacio para compartir quién soy, lo que construyo y lo que voy aprendiendo.
 
-El portafolio reúne mi presentación, herramientas, formación y proyectos. El cuaderno documenta mi recorrido en **Desarrollo de Aplicaciones Web**, con resúmenes en mis propias palabras, actividades y reflexiones.
+El portafolio reúne mi perfil profesional, herramientas, formación y proyectos. El cuaderno documenta mi recorrido en **Desarrollo de Aplicaciones Web**, con una vista previa de cada semana, actividades, evidencias y reflexiones.
 
 > Entender primero. Construir después. Y dejar registro del camino.
 
@@ -37,11 +37,16 @@ El portafolio reúne mi presentación, herramientas, formación y proyectos. El 
 | 🧰 Herramientas | Logos y barras por categoría de nivel, sin porcentajes de dominio. |
 | 🎓 Formación | Cursos, certificaciones y participación académica. |
 | 📖 Cuaderno | Una página independiente para cada una de las 15 semanas. |
+| 💻 Proyectos | FIS Conecta, rastreo GPS en Chilca y Qhichwa-Band, con mis aportes y enlaces al portal y al código de FIS Conecta. |
 | 📱 Diseño adaptable | Distribución para computadoras y celulares. |
 | ♿ Accesibilidad | Enlaces de salto, navegación por teclado y respeto al movimiento reducido. |
 
 <details>
 <summary><strong>Explorar los proyectos presentados</strong></summary>
+
+### FIS Conecta
+
+Bolsa de prácticas de Ingeniería de Sistemas de la UNCP. Adaptación del diseño y desarrollo del frontend en React. [Código](https://github.com/ZairRaaa/FisConecta) · [Portal](https://fisconecta-uncp.onrender.com/#/ingresar)
 
 ### Datos en movimiento
 

@@ -1,8 +1,8 @@
 import { useState } from 'react';
 
 const chapters = [
-  { id: 'sobre-mi', label: 'Sobre mí', note: 'De dónde vengo y qué me da curiosidad.', x: 64, y: 190 },
-  { id: 'proyectos', label: 'Proyectos', note: 'Ideas puestas a prueba con software y datos.', x: 145, y: 120 },
+  { id: 'proyectos', label: 'Proyectos', note: 'FIS Conecta, rastreo GPS en Chilca y Qhichwa-Band.', x: 64, y: 190 },
+  { id: 'sobre-mi', label: 'Perfil', note: 'Qué estudio y qué herramientas uso.', x: 145, y: 120 },
   { id: 'formacion', label: 'Formación', note: 'Lo que aprendí dentro y fuera de la universidad.', x: 239, y: 168 },
   { id: 'cuaderno', label: 'Cuaderno', note: 'Quince semanas para seguir el rastro de lo aprendido.', x: 326, y: 96 },
   { id: 'contacto', label: 'Contacto', note: 'Un punto de partida para conversar y colaborar.', x: 408, y: 49 },
@@ -27,10 +27,8 @@ export function JourneyMap() {
     <section className="journey-section wrap" aria-labelledby="journey-title">
       <div className="journey-intro">
         <div>
-          <p className="journey-kicker">MAPA DEL PORTAFOLIO</p>
-          <h2 id="journey-title">Una idea lleva a <em>otra.</em></h2>
+          <h2 id="journey-title">Mapa del <em>portafolio.</em></h2>
         </div>
-        <p>Elige una de las cinco paradas para explorar mi recorrido.</p>
       </div>
       <div className="journey-board">
         <figure className="journey-figure">

@@ -44,6 +44,12 @@ export const tools = [
     level: 'training',
   },
   {
+    name: 'JavaScript',
+    icon: 'javascript.svg',
+    description: 'Interacción, formularios y componentes web',
+    level: 'training',
+  },
+  {
     name: 'Talend',
     icon: 'talend.svg',
     description: 'Automatización de información',

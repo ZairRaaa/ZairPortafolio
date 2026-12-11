@@ -1,51 +1,23 @@
-import { Fragment, useRef } from 'react';
+import { useRef } from 'react';
 import { portraits } from '../../data/portraits.js';
-import { EditorialPhoto } from './EditorialPhoto.jsx';
 import { useHeroMotion } from './useHeroMotion.js';
 
-const wordRows = [
-  { depth: 18, words: ['React', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'Vite', 'Next.js', 'componentes'] },
-  { depth: 24, words: ['ideas', 'diseñar', 'construir', 'aprender', 'crear', 'explorar', 'conectar', 'innovar'] },
-  { depth: 30, words: ['Python', 'SQL', 'datos', 'Power BI', 'análisis', 'automatización', 'software', 'sistemas'] },
-  { depth: 36, words: ['<code />', '{ ideas }', 'desarrollo', 'UNCP', 'curiosidad', 'frontend', 'interfaces', 'tecnología'] },
+const heroTools = [
+  { name: 'React', icon: 'react', tone: '#a8ecff' },
+  { name: 'Django', icon: 'django', tone: '#a9e5c4' },
+  { name: 'Python', icon: 'python', tone: '#ffe39b' },
+  { name: 'PostgreSQL', icon: 'postgresql', tone: '#b2ccff' },
+  { name: 'Power BI', icon: 'powerbi', tone: '#ffe475' },
+  { name: 'Docker', icon: 'docker', tone: '#a9d8ff' },
 ];
-
-function WordGroup({ words }) {
-  return (
-    <div className="word-group">
-      {words.map(word => (
-        <Fragment key={word}><span>{word}</span><i>✧</i></Fragment>
-      ))}
-    </div>
-  );
-}
-
-function HeroDepth() {
-  return (
-    <div className="hero-depth" aria-hidden="true">
-      {wordRows.map(({ depth, words }, index) => (
-        <div key={depth} className={'depth-row depth-row-' + (index + 1)} data-depth={depth}>
-          <div className="word-track">
-            <WordGroup words={words} />
-            <WordGroup words={words} />
-          </div>
-        </div>
-      ))}
-    </div>
-  );
-}
-
-const portraitOrbit = 'M28 430 C56 296 231 112 415 63 C516 36 591 65 586 123 C579 231 403 439 232 526 C113 586 38 568 28 518';
 
 function PortraitOrbit() {
   return (
-    <svg className="portrait-orbit" viewBox="0 0 620 620" preserveAspectRatio="none" data-depth="16" aria-hidden="true" focusable="false">
-      <path className="orbit-guide" d={portraitOrbit} />
-      <path className="orbit-sweep" d={portraitOrbit} pathLength="100" />
-      <path className="orbit-guide orbit-secondary" d="M45 352 C104 227 258 91 409 43 C503 14 565 33 574 85 M108 551 C239 552 438 404 527 285" />
-      <circle className="orbit-node" cx="415" cy="63" r="4" />
-      <circle className="orbit-node" cx="232" cy="526" r="3" />
-      <path className="orbit-crosshair" d="M415 49v28m-14-14h28M28 421v18m-9-9h18" />
+    <svg className="profile-orbit" viewBox="0 0 520 600" data-depth="14" aria-hidden="true" focusable="false">
+      <path className="profile-orbit-path" d="M22 432C50 326 177 143 354 64C446 24 509 39 501 117C489 225 382 434 190 523C75 577 22 568 22 485" />
+      <circle className="profile-orbit-node" cx="354" cy="64" r="5" />
+      <circle className="profile-orbit-node" cx="190" cy="523" r="3" />
+      <path className="profile-orbit-cross" d="M354 46v36m-18-18h36M22 422v20m-10-10h20" />
     </svg>
   );
 }
@@ -53,51 +25,42 @@ function PortraitOrbit() {
 export function Hero() {
   const hero = useRef(null);
   const { paused, togglePaused, motionPaused, showPauseControl } = useHeroMotion(hero);
+  const photo = portraits.intro;
 
   return (
-    <section
-      className="hero wrap"
-      id="inicio"
-      aria-labelledby="hero-title"
-      data-motion-paused={motionPaused ? '' : undefined}
-      ref={hero}
-    >
-      <HeroDepth />
-      <button
-        className="hero-motion"
-        type="button"
-        aria-pressed={paused}
-        hidden={!showPauseControl}
-        onClick={togglePaused}
-      >
-        {paused ? 'Activar animación' : 'Pausar animación'}
-      </button>
-      <div className="hero-copy">
-        <div className="eyebrow">PORTAFOLIO PERSONAL · INGENIERÍA DE SISTEMAS</div>
-        <h1 id="hero-title">
-          <span className="greeting-light">Hola, soy</span><br /><span className="name-light">Zair Ken<span className="name-dot">.</span></span>
-        </h1>
-        <p className="hero-statement">La curiosidad me mueve.<br />La tecnología me permite <em>crear.</em></p>
-        <p className="hero-description">Estudiante de la UNCP. Conecto el desarrollo de software, los datos y las ganas de aprender para convertir ideas en soluciones útiles.</p>
-        <div className="hero-actions">
-          <a className="button primary" href="#proyectos">Explora mis proyectos <span aria-hidden="true">↗</span></a>
-          <a className="text-link" href="pages/cuaderno/index.html">Mi cuaderno <span aria-hidden="true">↗</span></a>
+    <section className="profile-hero wrap" id="inicio" aria-labelledby="hero-title" data-motion-paused={motionPaused ? '' : undefined} ref={hero}>
+      <div className="profile-hero-main">
+        <div className="profile-hero-copy">
+          <p className="profile-eyebrow">ESTUDIANTE DE INGENIERÍA DE SISTEMAS · UNCP</p>
+          <h1 id="hero-title">Zair Ken <span>Rojas Cerron</span></h1>
+          <p className="profile-hero-statement">Desarrollo web, análisis de datos y automatización.</p>
+          <p className="profile-hero-summary">He trabajado en una bolsa de prácticas para mi facultad y en herramientas para monitorear rutas de recolección en Chilca.</p>
+          <div className="profile-hero-actions">
+            <a className="profile-primary" href="#proyectos">Ver mis proyectos <span aria-hidden="true">↗</span></a>
+            <a className="profile-secondary" href="#sobre-mi">Perfil profesional <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
-        <div className="hero-location">
-          <span aria-hidden="true">◎</span> Chupaca, Junín · Perú <span className="location-line"></span> Aprendiendo y construyendo
-        </div>
-      </div>
-      <div className="hero-visual portrait-intro">
-        <figure className="editorial-photo intro-photo">
-          <EditorialPhoto photo={portraits.intro} />
+        <figure className="profile-portrait">
+          <div className="profile-portrait-frame">
+            <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} fetchPriority="high" />
+          </div>
+          <PortraitOrbit />
+          <figcaption><img src="assets/images/logos/Logo_uncp.webp" alt="" width="32" height="32" /><span><strong>Ingeniería de Sistemas</strong><small>UNCP · 9.º semestre</small></span></figcaption>
+          <button className="profile-motion" type="button" aria-pressed={paused} hidden={!showPauseControl} onClick={togglePaused}>
+            {paused ? 'Activar animación' : 'Pausar animación'}
+          </button>
         </figure>
-        <PortraitOrbit />
-        <div className="university-badge">
-          <img src="assets/images/logos/Logo_uncp.webp" alt="Escudo de la UNCP" width="52" height="52" />
-          <div><strong>Ingeniería de Sistemas</strong><span>UNCP · 9.º semestre</span></div>
-          <span className="badge-spark" aria-hidden="true">✳</span>
-        </div>
       </div>
+      <ul className="profile-tech-strip" aria-label="Tecnologías utilizadas en mis proyectos">
+        {heroTools.map(tool => (
+          <li key={tool.name}>
+            <span className="profile-tech-icon" style={{ '--tech-tone': tool.tone }}>
+              <img src={`assets/images/herramientas/${tool.icon}.svg`} alt="" width="18" height="18" />
+            </span>
+            {tool.name}
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

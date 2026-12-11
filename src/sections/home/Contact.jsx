@@ -26,10 +26,9 @@ export function Contact() {
 
   return (
     <>
-      <div className="section-marker">05 / CONTACTO</div>
       <div className="contact-grid" ref={grid}>
         <div>
-          <h2>Las buenas ideas<br />empiezan con un <em>hola.</em></h2>
+          <h2 className="profile-section-title">Hablemos de <em>proyectos.</em></h2>
           <figure className="editorial-photo contact-photo">
             <EditorialPhoto photo={portraits.contact} />
           </figure>

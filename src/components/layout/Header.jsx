@@ -4,8 +4,8 @@ import { useAppearance } from '../../hooks/useAppearance.js';
 import { AppearanceControls } from './AppearanceControls.jsx';
 
 const navigation = [
-  { id: 'sobre-mi', label: 'Sobre mí' },
   { id: 'proyectos', label: 'Proyectos' },
+  { id: 'sobre-mi', label: 'Perfil' },
   { id: 'formacion', label: 'Formación' },
   { id: 'cuaderno', label: 'Cuaderno', count: weeks.length },
 ];

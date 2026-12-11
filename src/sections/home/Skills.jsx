@@ -30,15 +30,13 @@ function ToolCard({ tool }) {
   );
 }
 
-export function Skills({ ref }) {
+export function Skills() {
   return (
-    <div className="skills" ref={ref}>
+    <div className="skills">
       <div className="skills-heading">
         <div>
-          <span className="section-marker">CONOCIMIENTOS EN PRÁCTICA</span>
-          <h3>Mi caja de <em>herramientas.</em></h3>
+          <h3>Herramientas de <em>trabajo.</em></h3>
         </div>
-        <p>Datos, desarrollo y colaboración.<br />Distintas herramientas, una misma curiosidad.</p>
       </div>
       <div className="tool-grid">
         {tools.map(tool => <ToolCard key={tool.name} tool={tool} />)}

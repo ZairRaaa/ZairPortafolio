@@ -18,11 +18,7 @@ function CertificateCard({ certificate }) {
 export function Education() {
   return (
     <>
-      <div className="section-marker">03 / FORMACIÓN Y CERTIFICACIONES</div>
-      <div className="section-heading">
-        <h2>Aprender es invertir<br />en lo que <em>viene.</em></h2>
-        <p>Una formación que conecta la universidad<br />con la práctica y el aprendizaje continuo.</p>
-      </div>
+      <h2 className="profile-section-title">Formación y <em>certificaciones.</em></h2>
       <div className="academic-banner">
         <div className="university-card">
           <img
@@ -38,7 +34,7 @@ export function Education() {
             <p>{universityName}</p>
           </div>
         </div>
-        <div className="academic-semester"><strong>9.º</strong><span>SEMESTRE</span></div>
+        <div className="academic-semester"><strong>9.º</strong><span>SEMESTRE<br />2026-II</span></div>
       </div>
       <div className="certificates-heading">
         <h3>Mis cursos y certificaciones</h3>

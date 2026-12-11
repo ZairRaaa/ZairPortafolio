@@ -161,24 +161,26 @@ export function WeekFive() {
       </section>
       <section className="week-section" id="silabo">
         <span className="section-marker">04 / LA RUTA DEL SÍLABO</span><h2>Lo que viene<br /><em>después del inicio.</em></h2>
-        <p className="section-lead">La semana plantea un recorrido más amplio. Estos temas quedan como referencia para continuar; no se presentan como ejercicios realizados en la sesión.</p>
+        <p className="section-lead">La sesión se centró en crear plantillas. La práctica de composición con React y estilos se recuperó después con TecnoAndes y quedó documentada en la semana 6.</p>
         <div className="syllabus-list">
           <details>
             <summary>01 · Estructura, operación y CSR <span>Referencia</span></summary>
             <p>Comprender cómo se inicia una aplicación, cómo se gestionan sus dependencias y dónde se renderiza la interfaz.</p>
           </details>
           <details>
-            <summary>02 · Componentes, JSX, props y children <span>Por desarrollar</span></summary>
+            <summary>02 · Componentes, JSX, props y children <span>Aplicación</span></summary>
             <p>JSX permite expresar marcado dentro de JavaScript. Las props transmiten información a un componente; children recibe el contenido anidado entre sus etiquetas.</p>
+            <a href="../semana-06/index.html#tecnoandes">Ver cómo se componen los paneles de TecnoAndes ↗</a>
           </details>
           <details>
-            <summary>03 · Estilos en una aplicación <span>Por desarrollar</span></summary>
+            <summary>03 · Estilos en una aplicación <span>Aplicación</span></summary>
             <p>El sílabo incluye estilos inline, hojas CSS, CSS Modules, styled-components y frameworks CSS. Son alternativas con diferentes formas de organizar y aplicar los estilos.</p>
+            <a href="../semana-06/index.html#tecnoandes">Ver el laboratorio de estilos de TecnoAndes ↗</a>
           </details>
           <details>
-            <summary>04 · Laboratorio 05A <span>Pendiente</span></summary>
-            <p>Pasar datos con props y children para mostrarlos en un componente hijo. Este laboratorio no se desarrolló en la actividad descrita.</p>
-            <a href="https://react.dev/learn/passing-props-to-a-component">Consultar props y children en React ↗</a>
+            <summary>04 · Práctica de composición <span>Recuperación</span></summary>
+            <p>El laboratorio del sílabo pedía pasar datos a un componente hijo con props y children. En la recuperación, TecnoAndes usa esa composición en sus paneles y tarjetas de métricas.</p>
+            <a href="../semana-06/index.html#tecnoandes">Abrir la práctica recuperada ↗</a>
           </details>
         </div>
       </section>

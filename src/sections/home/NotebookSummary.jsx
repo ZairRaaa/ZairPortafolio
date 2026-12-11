@@ -24,7 +24,7 @@ export function NotebookSummary() {
             </a>
           ))}
         </div>
-        <p><span className="small-dot"></span> Un espacio en construcción, semana a semana.</p>
+        <p><span className="small-dot"></span> {weeks.length} semanas documentadas, desde los fundamentos hasta el proyecto final.</p>
       </div>
     </div>
   );

@@ -61,6 +61,14 @@ export function WeekFifteen() {
           <span className="section-marker">01 / EL PROYECTO FINAL · <time dateTime="2026-12-07">7 DE DICIEMBRE</time></span>
           <h2>Una bolsa de prácticas<br /><em>para la facultad.</em></h2>
           <p className="section-lead">FIS Conecta responde al caso 16 del curso, Bolsa de Prácticas Preprofesionales y Seguimiento de Egresados. El objetivo es reunir en un portal las ofertas, la postulación y el seguimiento de cada trámite de la Facultad de Ingeniería de Sistemas.</p>
+          <nav className="project-directory" aria-label="Enlaces de FIS Conecta">
+            <a className="repo-link" href="https://github.com/ZairRaaa/FisConecta">
+              <strong>Ver código en GitHub</strong><span aria-hidden="true">↗</span>
+            </a>
+            <a className="repo-link" href="https://fisconecta-uncp.onrender.com/#/ingresar">
+              <strong>Abrir el portal de FIS Conecta</strong><span aria-hidden="true">↗</span>
+            </a>
+          </nav>
           <div className="project-directory">
             <a href="#arquitectura"><span>IMPLEMENTACIÓN</span><h3>Interfaz y API ↗</h3><p>Cómo se integraron React, Django REST y PostgreSQL.</p></a>
             <a href="#postulacion"><span>CASO DE EVALUACIÓN</span><h3>Una postulación completa ↗</h3><p>La misma convocatoria vista desde los dos roles.</p></a>

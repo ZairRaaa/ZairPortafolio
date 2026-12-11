@@ -5,6 +5,7 @@ const indexTopics = {
   12: 'Formularios, sesiones y permisos',
   13: 'APIs REST con Django REST Framework',
   14: 'Microservicios, Docker y Kubernetes',
+  15: 'FIS Conecta, proyecto final',
 };
 
 export const weeks = Array.from({ length: 15 }, (_, index) => {

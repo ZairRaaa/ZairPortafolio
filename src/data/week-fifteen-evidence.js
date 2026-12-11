@@ -1,0 +1,110 @@
+export const weekFifteenEvidence = {
+  arquitectura: [
+    {
+      src: 'images/arquitectura.webp',
+      title: 'Arquitectura de FIS Conecta',
+      description: 'El diagrama del informe conecta el navegador, el contenedor web en Render y PostgreSQL. La API también consulta perfiles públicos de GitHub.',
+      width: 1400,
+      height: 520,
+    },
+    {
+      src: 'images/swagger.webp',
+      title: 'El contrato de ofertas en Swagger',
+      description: 'Swagger muestra las operaciones del recurso de ofertas, como listar, crear, publicar y postular. Captura del informe.',
+      width: 1694,
+      height: 694,
+    },
+  ],
+  perfiles: [
+    {
+      src: 'images/demo-acceso.jpg',
+      title: 'Acceso al portal y a la demostración',
+      description: 'La pantalla de acceso de la copia local permite probar los roles de estudiante y administrador con datos ficticios.',
+      width: 1280,
+      height: 720,
+    },
+    {
+      src: 'images/perfil-tecnico.webp',
+      title: 'El perfil técnico del estudiante',
+      description: 'La captura del informe muestra el perfil de prueba en modo oscuro, sus tecnologías, el indicador de completitud y la sección de CV.',
+      width: 1890,
+      height: 1175,
+    },
+  ],
+  postulacion: [
+    {
+      src: 'images/demo-publicacion.jpg',
+      title: 'Preparar una convocatoria',
+      description: 'Coordinación completa el formulario de la oferta ficticia y revisa la tarjeta que verá el estudiante.',
+      width: 1265,
+      height: 712,
+    },
+    {
+      src: 'images/demo-catalogo.jpg',
+      title: 'Encontrar la oferta publicada',
+      description: 'Al buscar desarrollo backend en el catálogo del estudiante aparece la convocatoria que se publicó en la demo.',
+      width: 1265,
+      height: 712,
+    },
+    {
+      src: 'images/demo-detalle.jpg',
+      title: 'Revisar las condiciones antes de postular',
+      description: 'El detalle muestra modalidad, jornada, subvención, funciones y requisitos antes de enviar una copia del perfil.',
+      width: 1265,
+      height: 712,
+    },
+    {
+      src: 'images/demo-candidatos.jpg',
+      title: 'Recibir la candidatura en coordinación',
+      description: 'La lista de candidatos de la oferta incluye una postulación ficticia en estado Enviada y el enlace al perfil que se presentó.',
+      width: 1280,
+      height: 720,
+    },
+    {
+      src: 'images/demo-historial.jpg',
+      title: 'Consultar el resultado y su historial',
+      description: 'Al regresar al rol estudiante, el detalle muestra el resultado Seleccionado junto con la transición desde Enviada.',
+      width: 1280,
+      height: 720,
+    },
+  ],
+  seguimiento: [
+    {
+      src: 'images/panel.webp',
+      title: 'Organizar el trabajo de coordinación',
+      description: 'El panel del informe resume ofertas activas, candidatos y trámites por revisar en un entorno de prueba.',
+      width: 1890,
+      height: 1175,
+    },
+    {
+      src: 'images/entrevistas.webp',
+      title: 'Consultar entrevistas y sus estados',
+      description: 'La evidencia del informe muestra entrevistas ficticias y permite identificar cuáles están confirmadas o tienen una reprogramación pendiente.',
+      width: 1890,
+      height: 1175,
+    },
+    {
+      src: 'images/convenio.webp',
+      title: 'Revisar un convenio aprobado',
+      description: 'El ejemplo del informe presenta las condiciones de la práctica, los documentos de respaldo y las comprobaciones de coordinación.',
+      width: 1890,
+      height: 1175,
+    },
+    {
+      src: 'images/notificaciones.webp',
+      title: 'Volver al trámite desde un aviso',
+      description: 'El centro de notificaciones del informe muestra avisos de ejemplo, su estado de lectura y accesos a los trámites relacionados.',
+      width: 1890,
+      height: 1175,
+    },
+  ],
+  reportes: [
+    {
+      src: 'images/empleabilidad.webp',
+      title: 'Comparar indicadores de empleabilidad',
+      description: 'El reporte original identifica sus 120 registros como ficticios y muestra indicadores de ejemplo y su distribución por especialidad.',
+      width: 1890,
+      height: 1175,
+    },
+  ],
+};

@@ -75,7 +75,7 @@ Sistema de rastreo GPS de vehículos de residuos sólidos para la **Municipalida
 | [Semana 12](pages/cuaderno/semana-12/index.html) | Fechas en JSP, Mesa de ayuda y tres casos grupales: préstamos, consultas médicas y asistencia y permisos. Diecinueve capturas ampliables. | ✅ Documentada |
 | [Semana 13](pages/cuaderno/semana-13/index.html) | API de tareas, Biblioteca Universitaria y TecnoMarket: serialización, filtros, paginación, permisos y OpenAPI. Diecinueve evidencias ampliables. | ✅ Documentada |
 | [Semana 14](pages/cuaderno/semana-14/index.html) | API de productos y microservicios Auth + Catálogo: Docker Compose, JWT, Kubernetes, recuperación, trazas y métricas. Dieciséis evidencias ampliables. | ✅ Documentada |
-| Semana 15 | Página preparada para documentar los siguientes aprendizajes. | 📝 Por desarrollar |
+| [Semana 15](pages/cuaderno/semana-15/index.html) | FIS Conecta, proyecto final de prácticas preprofesionales con React y Django REST. Flujo de postulación, entrevistas, convenios y empleabilidad, con catorce evidencias ampliables. | ✅ Documentada |
 
 La primera semana incluye un recorrido interactivo de una petición web, una pregunta de repaso y fuentes de consulta.
 
@@ -129,7 +129,7 @@ El prefijo `/ZairPortafolio/` en `vite.config.js` corresponde a esa URL. Revisa 
 
 ## Continuar el cuaderno
 
-- Para completar una semana pendiente, toma `src/pages/weeks/PendingWeek.jsx` como punto de partida y crea una página propia con `WeekLayout`. Dale su entrada en `src/entries/` y añade su ruta después de la lista de plantillas en `vite.config.js` para asignarle el componente nuevo. Apunta el módulo de su HTML a la nueva entrada para hidratar el mismo componente.
+- Cada semana tiene un componente, una entrada en `src/entries/` enlazada desde su HTML y una ruta asignada al componente en `vite.config.js` para generar el contenido inicial.
 - Conserva la URL de la semana y guarda las evidencias en su carpeta `images/`. Actualiza los datos de `src/data/weeks.js` cuando corresponda y el estado de la semana en este README.
 - Ejecuta lint y build y comprueba en la vista previa el acceso directo a la semana y sus enlaces.
 
